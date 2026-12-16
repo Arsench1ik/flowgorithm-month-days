@@ -4,9 +4,10 @@
         <attribute name="name" value="days"/>
         <attribute name="authors" value="Axtamjonov-Arslonbek"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-11 05:43:14 "/>
+        <attribute name="saved" value="2026-12-16 05:04:05 "/>
         <attribute name="created" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDQ6MzI6NDcgIjszNTI0"/>
         <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDU6NDM6MTQgIjsxOzM2Mjk="/>
+        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0xNjsiMDU6MDQ6MDUgIjsxOzM2Mjc="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -14,7 +15,7 @@
             <output expression="&quot;&#1085;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077; &#1075;&#1086;&#1076;&quot;" newline="True"/>
             <declare name="year" type="Integer" array="False" size=""/>
             <input variable="year"/>
-            <output expression="&quot;&#1085;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077; &#1084;&#1077;&#1089;&#1103;&#1094;&quot;" newline="True"/>
+            <output expression="&quot;&#1085;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077; &#1084;&#1077;&#1089;&#1103;&#1094;:&quot;" newline="True"/>
             <declare name="month" type="Integer" array="False" size=""/>
             <input variable="month"/>
             <declare name="days" type="Integer" array="False" size=""/>
