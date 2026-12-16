@@ -4,10 +4,10 @@
         <attribute name="name" value="days"/>
         <attribute name="authors" value="Axtamjonov-Arslonbek"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 05:04:05 "/>
+        <attribute name="saved" value="2026-12-16 05:30:42 "/>
         <attribute name="created" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDQ6MzI6NDcgIjszNTI0"/>
         <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDU6NDM6MTQgIjsxOzM2Mjk="/>
-        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0xNjsiMDU6MDQ6MDUgIjsxOzM2Mjc="/>
+        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0xNjsiMDU6MzA6NDIgIjsyOzM2Mjg="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -15,18 +15,53 @@
             <output expression="&quot;&#1085;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077; &#1075;&#1086;&#1076;&quot;" newline="True"/>
             <declare name="year" type="Integer" array="False" size=""/>
             <input variable="year"/>
+            <if expression="year &lt; 0">
+                <then>
+                    <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1099;&#1081; &#1075;&#1086;&#1076;&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
             <output expression="&quot;&#1085;&#1072;&#1087;&#1080;&#1096;&#1080;&#1090;&#1077; &#1084;&#1077;&#1089;&#1103;&#1094;:&quot;" newline="True"/>
             <declare name="month" type="Integer" array="False" size=""/>
             <input variable="month"/>
-            <declare name="days" type="Integer" array="False" size=""/>
-            <if expression="month == 4 or month == 6 or month == 9 or month == 11">
+            <if expression="month &lt;1 or month &gt;12">
                 <then>
-                    <assign variable="days" expression="30"/>
-                    <output expression="&quot;30 &#1076;&#1085;&#1077;&#1081;&quot;" newline="True"/>
+                    <output expression="&quot;&#1053;&#1074;&#1077;&#1088;&#1085;&#1099;&#1081; &#1084;&#1077;&#1089;&#1103;&#1094;&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <declare name="days" type="Integer" array="False" size=""/>
+            <declare name="leap" type="Boolean" array="False" size=""/>
+            <assign variable="leap" expression="(year %4 == 0 and year %100 !=0) or year %400 == 0"/>
+            <if expression="month == 2">
+                <then>
+                    <if expression="leap">
+                        <then>
+                            <assign variable="days" expression="29"/>
+                        </then>
+                        <else>
+                            <assign variable="days" expression="28"/>
+                        </else>
+                    </if>
                 </then>
                 <else>
-                    <assign variable="days" expression="31"/>
-                    <output expression="&quot;31 &#1076;&#1085;&#1077;&#1081;&quot;" newline="True"/>
+                    <if expression="month == 4 or month == 6 or month == 9 or month == 11">
+                        <then>
+                            <assign variable="days" expression="30"/>
+                        </then>
+                        <else>
+                            <assign variable="days" expression="31"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;&#1044;&#1085;&#1077;&#1081;:&quot; &amp; days" newline="True"/>
+            <if expression="leap">
+                <then>
+                    <output expression="&quot;&#1042;&#1080;&#1089;&#1086;&#1082;&#1086;&#1089;&#1085;&#1099;&#1081;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;&#1053;&#1077; &#1074;&#1080;&#1089;&#1086;&#1082;&#1086;&#1089;&#1085;&#1099;&#1081;&quot;" newline="True"/>
                 </else>
             </if>
         </body>
