@@ -4,10 +4,10 @@
         <attribute name="name" value="days"/>
         <attribute name="authors" value="Axtamjonov-Arslonbek"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-21 05:00:16 "/>
+        <attribute name="saved" value="2026-12-21 05:21:19 "/>
         <attribute name="created" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDQ6MzI6NDcgIjszNTI0"/>
         <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDU6NDM6MTQgIjsxOzM2Mjk="/>
-        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0yMTsiMDU6MDA6MTYgIjs2OzM2MjY="/>
+        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0yMTsiMDU6MjE6MTkgIjs3OzM2MzM="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -54,7 +54,7 @@
                                         </if>
                                     </else>
                                 </if>
-                                <output expression="&quot;&#1044;&#1085;&#1077;&#1081;:&quot; &amp; days" newline="True"/>
+                                <output expression="&quot;&#1044;&#1085;&#1077;&#1081;: &quot; &amp; days" newline="True"/>
                                 <if expression="leap">
                                     <then>
                                         <output expression="&quot;&#1042;&#1080;&#1089;&#1086;&#1082;&#1086;&#1089;&#1085;&#1099;&#1081;&quot;" newline="True"/>
