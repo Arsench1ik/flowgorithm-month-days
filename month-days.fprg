@@ -4,10 +4,10 @@
         <attribute name="name" value="days"/>
         <attribute name="authors" value="Axtamjonov-Arslonbek"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-20 12:45:42 "/>
+        <attribute name="saved" value="2026-12-21 05:00:16 "/>
         <attribute name="created" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDQ6MzI6NDcgIjszNTI0"/>
         <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDk7MjAyNi0xMi0xMTsiMDU6NDM6MTQgIjsxOzM2Mjk="/>
-        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0yMDsiMTI6NDU6NDIgIjs0OzM2Mjk="/>
+        <attribute name="edited" value="QXh0YW1qb25vdi1BcnNsb25iZWs7UEMtMDU7MjAyNi0xMi0yMTsiMDU6MDA6MTYgIjs2OzM2MjY="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -26,7 +26,7 @@
                     <else>
                         <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1084;&#1077;&#1089;&#1103;&#1094;:&quot;" newline="True"/>
                         <input variable="month"/>
-                        <if expression="month &gt;= 1 or month &lt;=12">
+                        <if expression="month  &lt; 1 or month &gt; 12">
                             <then>
                                 <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1099;&#1081; &#1084;&#1077;&#1089;&#1103;&#1094;&quot;" newline="True"/>
                             </then>
@@ -64,14 +64,14 @@
                                     </else>
                                 </if>
                                 <assign variable="checked" expression="checked + 1"/>
-                                <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1075;&#1086;&#1076;&quot;" newline="True"/>
-                                <input variable="year"/>
                             </else>
                         </if>
                     </else>
                 </if>
+                <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1075;&#1086;&#1076;&quot;" newline="True"/>
+                <input variable="year"/>
             </while>
-            <output expression="&quot;&#1055;&#1088;&#1086;&#1074;&#1077;&#1088;&#1077;&#1085;&#1085;&#1086;&quot; &amp; checked" newline="True"/>
+            <output expression="&quot;&#1055;&#1088;&#1086;&#1074;&#1077;&#1088;&#1077;&#1085;&#1086;:&quot; &amp; checked" newline="True"/>
         </body>
     </function>
 </flowgorithm>
